@@ -1,0 +1,234 @@
+{
+  "common": {
+    "welcome": "صادق ایگری کمپلکس میں خوش آمدید",
+    "back": "واپس",
+    "next": "اگلا",
+    "save": "محفوظ کریں",
+    "cancel": "منسوخ",
+    "confirm": "تصدیق",
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "خرابی",
+    "success": "کامیابی",
+    "yes": "ہاں",
+    "no": "نہیں",
+    "search": "تلاش",
+    "filter": "فلٹر",
+    "apply": "لاگو کریں",
+    "reset": "دوبارہ سیٹ کریں",
+    "close": "بند کریں",
+    "open": "کھولیں",
+    "view_all": "سب دیکھیں",
+    "book_now": "ابھی بک کریں",
+    "selectLanguage": "زبان منتخب کریں",
+    "contact": "رابطہ",
+    "call": "کال کریں",
+    "email": "ای میل",
+    "language": "زبان"
+  },
+  "navigation": {
+    "products": "مصنوعات",
+    "services": "خدمات",
+    "field_visits": "کھیت کا دورہ",
+    "profile": "پروفائل",
+    "home": "گھر"
+  },
+  "auth": {
+    "login": "لاگ ان",
+    "signup": "سائن اپ",
+    "logout": "لاگ آؤٹ",
+    "welcome_back": "واپس خوش آمدید!",
+    "create_account": "اکاؤنٹ بنائیں",
+    "email": "ای میل ایڈریس",
+    "emailPlaceholder": "اپنا ای میل ایڈریس داخل کریں",
+    "password": "پاس ورڈ",
+    "passwordPlaceholder": "اپنا پاس ورڈ داخل کریں",
+    "confirm_password": "پاس ورڀ کی تصدیق",
+    "full_name": "مکمل نام",
+    "phone": "فون نمبر",
+    "forgot_password": "پاس ورڈ بھول گئے؟",
+    "signin_subtitle": "زرعی خدمات تک رسائی کے لیے سائن ان کریں",
+    "signup_subtitle": "معیاری زرعی حل کے لیے ہمارے ساتھ شامل ہوں",
+    "agree_terms": "میں خدمات کی شرائط اور رازداری کی پالیسی سے اتفاق کرتا ہوں",
+    "signin": "سائن ان",
+    "create_account_btn": "اکاؤنٹ بنائیں",
+    "have_account": "پہلے سے اکاؤنٹ موجود ہے؟",
+    "no_account": "اکاؤنٹ نہیں ہے؟"
+  },
+  "home": {
+    "welcome_message": "صادق ایگری کمپلکس میں خوش آمدید!",
+    "tagline": "معیاری بیج • جدید حل • ماہرانہ دیکھ بھال",
+    "quick_actions": "فوری اعمال",
+    "featured_products": "خصوصی مصنوعات",
+    "categories": "اقسام",
+    "services": "ہماری خدمات",
+    "weather_tips": "موسمی تجاویز",
+    "expert_advice": "ماہرانہ مشورہ"
+  },
+  "products": {
+    "title": "زرعی مصنوعات",
+    "subtitle": "جدید کاشتکاری کے لیے معیاری مصنوعات",
+    "search_placeholder": "بیج، کھاد، آلات تلاش کریں...",
+    "expert_services": "ماہرانہ خدمات",
+    "product_categories": "مصنوعات کی اقسام",
+    "quality_products": "معیاری مصنوعات",
+    "see_all": "سب دیکھیں",
+    "todays_farming_tips": "آج کے کاشتکاری کے نکات",
+    "perfect_weather_spraying": "چھڑکاؤ کے لیے بہترین موسم",
+    "weather_tip_description": "آج اعتدال پسند درجہ حرارت اور کم ہوا کی رفتار کیڑے مار دوا کے استعمال کے لیے مثالی ہے۔",
+    "categories": {
+      "seeds": "بیج",
+      "fertilizers": "کھاد",
+      "pesticides": "کیڑے مار دوا",
+      "equipment": "آلات",
+      "all": "تمام مصنوعات"
+    },
+    "brands": {
+      "monsanto": "مونسانٹو",
+      "syngenta": "سنجینٹا",
+      "bayer": "بائر",
+      "dow": "ڈاؤ ایگرو ساینسز",
+      "all": "تمام برانڈز"
+    },
+    "price": "قیمت",
+    "rating": "ریٹنگ",
+    "reviews": "جائزے",
+    "in_stock": "دستیاب",
+    "out_of_stock": "ناموجود",
+    "add_to_cart": "کارٹ میں شامل کریں",
+    "view_details": "تفصیلات دیکھیں"
+  },
+  "services": {
+    "title": "صادق ایگری خدمات",
+    "subtitle": "ماہرانہ کاشتکاری حل",
+    "field_consultation": {
+      "title": "کھیت کا مشورہ",
+      "description": "آپ کے کھیت میں ماہرانہ زرعی مشورہ",
+      "duration": "2-3 گھنٹے",
+      "features": [
+        "مٹی کا جائزہ",
+        "فصل کی رہنمائی",
+        "مسائل کی تشخیص",
+        "علاج کا منصوبہ"
+      ]
+    },
+    "crop_diagnostics": {
+      "title": "فصل کی تشخیص",
+      "description": "AI سے بیماری اور کیڑوں کی شناخت",
+      "duration": "فوری",
+      "features": [
+        "بیماری کا پتا",
+        "کیڑوں کی شناخت",
+        "علاج کی تجاویز",
+        "ماہرانہ جائزہ"
+      ]
+    },
+    "soil_testing": {
+      "title": "مٹی کا ٹیسٹ",
+      "description": "مٹی کی مکمل صحت کا تجزیہ",
+      "duration": "1-2 دن",
+      "features": [
+        "غذائی اجزاء کا تجزیہ",
+        "پی ایچ ٹیسٹ",
+        "نامیاتی مادہ",
+        "تجاویز"
+      ]
+    },
+    "irrigation_planning": {
+      "title": "آبپاشی کی منصوبہ بندی",
+      "description": "پانی کے انتظام کا نظام",
+      "duration": "3-4 گھنٹے",
+      "features": [
+        "پانی کا آڈٹ",
+        "سسٹم ڈیزائن",
+        "لاگت کا تخمینہ",
+        "تنصیب کی رہنمائی"
+      ]
+    },
+    "crop_planning": {
+      "title": "فصل کی منصوبہ بندی",
+      "description": "موسمی فصل کا انتخاب اور منصوبہ",
+      "duration": "1-2 گھنٹے",
+      "features": [
+        "موسم کی منصوبہ بندی",
+        "فصل کا انتخاب",
+        "بازار کا تجزیہ",
+        "منافع کا تخمینہ"
+      ]
+    },
+    "equipment_rental": {
+      "title": "آلات کرایہ پر",
+      "description": "زرعی مشینری کرایہ پر",
+      "duration": "فی دن",
+      "features": [
+        "ٹریکٹر",
+        "کٹائی کی مشین",
+        "ہل چلانے والی مشین",
+        "اسپرے مشین"
+      ]
+    },
+    "quick_actions": {
+      "emergency_help": "ہنگامی مدد",
+      "weather_forecast": "موسمی پیشن گوئی",
+      "market_prices": "بازار کی قیمتیں",
+      "schemes": "سکیمیں"
+    },
+    "premium_package": {
+      "title": "پریمیم سروس پیکج",
+      "subtitle": "متعدد سروس بکنگ پر 20% چھوٹ حاصل کریں"
+    }
+  },
+  "field_visits": {
+    "title": "کھیت کی دورے کی خدمات",
+    "subtitle": "آپ کے کھیت میں ماہرانہ مشورہ",
+    "schedule_visit": "دورہ طے کریں",
+    "available_slots": "دستیاب وقت",
+    "select_date": "تاریخ منتخب کریں",
+    "select_time": "وقت منتخب کریں",
+    "farm_details": "کھیت کی تفصیلات",
+    "farm_size": "کھیت کا سائز",
+    "crop_type": "فصل کی قسم",
+    "issues": "مسائل/خدشات",
+    "contact_info": "رابطے کی معلومات",
+    "confirm_booking": "بکنگ کی تصدیق",
+    "booking_confirmed": "بکنگ کی تصدیق ہو گئی!"
+  },
+  "profile": {
+    "title": "پروفائل",
+    "subtitle": "آپ کا اکاؤنٹ",
+    "edit_profile": "پروفائل میں ترمیم",
+    "edit_profile_desc": "اپنی ذاتی معلومات اپ ڈیٹ کریں",
+    "delivery_addresses": "ڈیلیوری ایڈریسز",
+    "delivery_addresses_desc": "اپنے ڈیلیوری مقامات کا انتظام کریں",
+    "payment_methods": "ادائیگی کے طریقے",
+    "payment_methods_desc": "کارڈز اور ادائیگی کے اختیارات کا انتظام کریں",
+    "favorite_products": "پسندیدہ مصنوعات",
+    "favorite_products_desc": "اپنی پسندیدہ چیزیں دیکھیں",
+    "notifications": "اطلاعات",
+    "notifications_desc": "اطلاعات کی ترجیحات کا انتظام کریں",
+    "help_support": "مدد اور سپورٹ",
+    "help_support_desc": "مدد حاصل کریں اور سپورٹ سے رابطہ کریں",
+    "sign_in_required": "براہ کرم سائن ان کریں",
+    "access_profile": "اپنے پروفائل تک رسائی",
+    "sign_in_description": "اپنا پروفائل، آرڈرز، اور ترجیحات دیکھنے اور منظم کرنے کے لیے سائن ان کریں۔",
+    "sign_out": "سائن آؤٹ",
+    "logout_confirm": "کیا آپ واقعی سائن آؤٹ کرنا چاہتے ہیں؟",
+    "cancel": "منسوخ"
+  },
+  "errors": {
+    "required": "یہ فیلڈ ضروری ہے",
+    "invalid_email": "غلط ای میل ایڈریس",
+    "password_min": "پاس ورڈ کم از کم 6 حروف کا ہونا چاہیے",
+    "passwords_match": "پاس ورڈ میں فرق ہے",
+    "phone_invalid": "غلط فون نمبر",
+    "login_failed": "غلط ای میل یا پاس ورڈ",
+    "network_error": "نیٹ ورک میں خرابی۔ دوبارہ کوشش کریں۔",
+    "something_wrong": "کچھ غلط ہو گیا"
+  },
+  "success": {
+    "login": "لاگ ان کامیاب!",
+    "signup": "رجسٹریشن کامیاب!",
+    "profile_updated": "پروفائل کامیابی سے اپ ڈیٹ ہوا",
+    "booking_confirmed": "بکنگ کامیابی سے تصدیق ہوئی",
+    "message_sent": "پیغام کامیابی سے بھیجا گیا"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "common": {
+    "welcome": "Welcome to Sadiq Agri Complex",
+    "back": "Back",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "yes": "Yes",
+    "no": "No",
+    "search": "Search",
+    "filter": "Filter",
+    "apply": "Apply",
+    "reset": "Reset",
+    "close": "Close",
+    "open": "Open",
+    "view_all": "View All",
+    "book_now": "Book Now",
+    "selectLanguage": "Select Language",
+    "contact": "Contact",
+    "call": "Call",
+    "email": "Email",
+    "language": "Language"
+  },
+  "navigation": {
+    "products": "Products",
+    "services": "Services",
+    "field_visits": "Field Visits",
+    "profile": "Profile",
+    "home": "Home"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "welcome_back": "Welcome Back!",
+    "create_account": "Create Account",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email address",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirm_password": "Confirm Password",
+    "full_name": "Full Name",
+    "phone": "Phone Number",
+    "forgot_password": "Forgot Password?",
+    "signin_subtitle": "Sign in to access agricultural services",
+    "signup_subtitle": "Join us for quality agricultural solutions",
+    "agree_terms": "I agree to the Terms of Service and Privacy Policy",
+    "signin": "Sign In",
+    "create_account_btn": "Create Account",
+    "have_account": "Already have an account?",
+    "no_account": "Don't have an account?"
+  },
+  "home": {
+    "welcome_message": "Welcome to Sadiq Agri Complex!",
+    "tagline": "Quality Seeds • Modern Solutions • Expert Care",
+    "quick_actions": "Quick Actions",
+    "featured_products": "Featured Products",
+    "categories": "Categories",
+    "services": "Our Services",
+    "weather_tips": "Weather Tips",
+    "expert_advice": "Expert Advice"
+  },
+  "products": {
+    "title": "Agricultural Products",
+    "subtitle": "Quality products for modern farming",
+    "search_placeholder": "Search seeds, fertilizers, equipment...",
+    "expert_services": "Expert Services",
+    "product_categories": "Product Categories",
+    "quality_products": "Quality Products",
+    "see_all": "See All",
+    "todays_farming_tips": "Today's Farming Tips",
+    "perfect_weather_spraying": "Perfect Weather for Spraying",
+    "weather_tip_description": "Moderate temperature and low wind speed make it ideal for pesticide application today.",
+    "categories": {
+      "seeds": "Seeds",
+      "fertilizers": "Fertilizers",
+      "pesticides": "Pesticides",
+      "equipment": "Equipment",
+      "all": "All Products"
+    },
+    "brands": {
+      "monsanto": "Monsanto",
+      "syngenta": "Syngenta",
+      "bayer": "Bayer",
+      "dow": "Dow AgroSciences",
+      "all": "All Brands"
+    },
+    "price": "Price",
+    "rating": "Rating",
+    "reviews": "reviews",
+    "in_stock": "In Stock",
+    "out_of_stock": "Out of Stock",
+    "add_to_cart": "Add to Cart",
+    "view_details": "View Details"
+  },
+  "services": {
+    "title": "Sadiq Agri Services",
+    "subtitle": "Expert farming solutions",
+    "field_consultation": {
+      "title": "Field Consultation",
+      "description": "Expert agricultural advice at your farm",
+      "duration": "2-3 hours",
+      "features": [
+        "Soil assessment",
+        "Crop guidance",
+        "Problem diagnosis",
+        "Treatment plan"
+      ]
+    },
+    "crop_diagnostics": {
+      "title": "Crop Diagnostics",
+      "description": "AI-powered disease and pest identification",
+      "duration": "Instant",
+      "features": [
+        "Disease detection",
+        "Pest identification",
+        "Treatment recommendations",
+        "Expert review"
+      ]
+    },
+    "soil_testing": {
+      "title": "Soil Testing",
+      "description": "Complete soil health analysis",
+      "duration": "1-2 days",
+      "features": [
+        "Nutrient analysis",
+        "pH testing",
+        "Organic matter",
+        "Recommendations"
+      ]
+    },
+    "irrigation_planning": {
+      "title": "Irrigation Planning",
+      "description": "Water management system design",
+      "duration": "3-4 hours",
+      "features": [
+        "Water audit",
+        "System design",
+        "Cost estimation",
+        "Installation guide"
+      ]
+    },
+    "crop_planning": {
+      "title": "Crop Planning",
+      "description": "Seasonal crop selection and planning",
+      "duration": "1-2 hours",
+      "features": [
+        "Season planning",
+        "Crop selection",
+        "Market analysis",
+        "Profit estimation"
+      ]
+    },
+    "equipment_rental": {
+      "title": "Equipment Rental",
+      "description": "Agricultural machinery on rent",
+      "duration": "Per day",
+      "features": [
+        "Tractors",
+        "Harvesters",
+        "Tillers",
+        "Sprayers"
+      ]
+    },
+    "quick_actions": {
+      "emergency_help": "Emergency Help",
+      "weather_forecast": "Weather Forecast",
+      "market_prices": "Market Prices",
+      "schemes": "Schemes"
+    },
+    "premium_package": {
+      "title": "Premium Service Package",
+      "subtitle": "Get 20% off on multiple service bookings"
+    }
+  },
+  "field_visits": {
+    "title": "Field Visit Services",
+    "subtitle": "Expert consultation at your farm",
+    "schedule_visit": "Schedule Visit",
+    "available_slots": "Available Slots",
+    "select_date": "Select Date",
+    "select_time": "Select Time",
+    "farm_details": "Farm Details",
+    "farm_size": "Farm Size",
+    "crop_type": "Crop Type",
+    "issues": "Issues/Concerns",
+    "contact_info": "Contact Information",
+    "confirm_booking": "Confirm Booking",
+    "booking_confirmed": "Booking Confirmed!"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Your account",
+    "edit_profile": "Edit Profile",
+    "edit_profile_desc": "Update your personal information",
+    "delivery_addresses": "Delivery Addresses",
+    "delivery_addresses_desc": "Manage your delivery locations",
+    "payment_methods": "Payment Methods",
+    "payment_methods_desc": "Manage cards and payment options",
+    "favorite_products": "Favorite Products",
+    "favorite_products_desc": "View your liked items",
+    "notifications": "Notifications",
+    "notifications_desc": "Manage notification preferences",
+    "help_support": "Help & Support",
+    "help_support_desc": "Get help and contact support",
+    "sign_in_required": "Please Sign In",
+    "access_profile": "Access your profile",
+    "sign_in_description": "Sign in to view and manage your profile, orders, and preferences.",
+    "sign_out": "Sign Out",
+    "logout_confirm": "Are you sure you want to sign out?",
+    "cancel": "Cancel"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalid_email": "Invalid email address",
+    "password_min": "Password must be at least 6 characters",
+    "passwords_match": "Passwords do not match",
+    "phone_invalid": "Invalid phone number",
+    "login_failed": "Invalid email or password",
+    "network_error": "Network error. Please try again.",
+    "something_wrong": "Something went wrong"
+  },
+  "success": {
+    "login": "Login successful!",
+    "signup": "Registration successful!",
+    "profile_updated": "Profile updated successfully",
+    "booking_confirmed": "Booking confirmed successfully",
+    "message_sent": "Message sent successfully"
+  }
+}
